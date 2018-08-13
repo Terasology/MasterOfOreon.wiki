@@ -1,1 +1,1 @@
-.
+Adding new resource types is same as defining a new block in the game with an additional step of defining a class which extends the `Resources` class and declares the attributes of this resource. Subsequently this block can be used as a requirement for or a result of different types of task. This new resource can also be defined as crop with various growth stages and then added as new type `Plant` task.
