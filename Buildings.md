@@ -5,5 +5,4 @@ Buildings in MOO are constructed by the Oreons when a `Build` task is assigned t
   - Move the region corresponding to the Chest block to the top of the `regionsToFill` list as the `BuildingResourceSystem` checks the zero'th index for the chest entity for resource addition and removal from a building.
   - Add the `FallingBlocksPlacementAlgorithmComponent` to the prefab if you wish to use the falling blocks animation for the building's construction.  
   Check the [`laboratory`](https://github.com/Terasology/MasterOfOreon/blob/master/assets/prefabs/structureTemplates/laboratory.prefab) prefab for an example.
-- **Add the new building to MOO's systems** : This step is necessary when adding a new type of building. 
-  - Add it to the `BuildingType` enum. This enum
+- **Add the new building to MOO's systems** : This step is necessary when adding a new type of building. Add it to the `BuildingType` enum. This enum should be named in accordance with the `type` declared in the  previous step(without the level number), as this is used to fetch the building's prefab for construction.
