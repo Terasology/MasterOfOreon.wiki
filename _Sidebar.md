@@ -1,5 +1,5 @@
 ## Contributor Guidelines
-* [**Content addition**](https://github.com/Terasology/MasterOfOreon/wiki) 
+* **Content addition**
   * [Buildings](https://github.com/Terasology/MasterOfOreon/wiki/Buildings)
   * [Tasks](https://github.com/Terasology/MasterOfOreon/wiki/Tasks)
   * [Research recipes](https://github.com/Terasology/MasterOfOreon/wiki/Research-Recipes)
