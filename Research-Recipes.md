@@ -1,1 +1,1 @@
-.
+A new Research recipe can be added by defining a research recipe prefab and a corresponding book for this recipe. For example the Cookie Crop Research [recipe](https://github.com/Terasology/MasterOfOreon/blob/master/assets/prefabs/researchRecipes/cookieCropResearchRecipe.prefab) and [book](https://github.com/Terasology/MasterOfOreon/blob/master/assets/prefabs/books/cookieCropResearchBook.prefab). Also, the ResearchSystem should be modified, specifically the `getBooksToAdd` method to define at what level of the laboratory this book should be given to the player.
